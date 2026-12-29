@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة crypto_candle_fetcher للغة APL
 
 مكتبة crypto_candle_fetcher للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `crypto_candle_fetcher`.
